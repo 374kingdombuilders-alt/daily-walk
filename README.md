@@ -24,7 +24,11 @@ A habit tracker for daily habits (water, exercise, devotional, prayer, and any y
 
 All data is stored on the device only.
 
-## Install it as a real app (no Expo Go)
+## Download the Android app
+
+Every push to `main` builds a new APK with GitHub Actions and publishes it on the repo's **Releases** page. Download the latest `DailyWalk-v1.0.N.apk` on your phone and open it. If Android asks, allow installs from your browser.
+
+### Building with EAS instead
 
 You need a free Expo account (`npx eas-cli@latest login`).
 
